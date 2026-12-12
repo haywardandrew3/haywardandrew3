@@ -11,6 +11,7 @@ We build English BaZi tools and write guides for checking chart inputs and readi
 Keep personal records in your own notes.
 
 - **Comparing results?** [Use our free input-comparison ledger](https://yuvyn-bazi.blogspot.com/2026/10/two-bazi-calculators-disagree-audit.html).
+- **Only know your birthday?** [Get a free Day Master estimate](https://yuvyn.com/bazi-calculator?utm_source=github&utm_medium=referral&utm_campaign=team_profile_day_master_v1). Leave the time blank. The estimate cannot recover a missing birth time.
 - **Have a recorded birth time?** [Create a free Four Pillars and Day Master chart](https://yuvyn.com/bazi-calculator?utm_source=github&utm_medium=referral&utm_campaign=team_profile_v1). A recorded birth time and a selected birthplace are required. Personal AI interpretation is optional and paid.
 - **Birth time unknown?** [Read this before turning a guess into a chart input](https://yuvyn-bazi.blogspot.com/2026/10/unknown-birth-time-dont-turn-guess-into.html).
 
